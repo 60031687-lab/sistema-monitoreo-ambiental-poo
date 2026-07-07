@@ -1,0 +1,147 @@
+{
+    "fecha_guardado": "2026-07-06T22:28:00",
+    "sensores": [
+        {
+            "id_sensor": "A001",
+            "nombre_sensor": "Sensor de Aire Urbano",
+            "tipo": "SensorAire",
+            "ubicacion": "Zona urbana central",
+            "estado": "activo",
+            "unidad_medida": "ICA Aire",
+            "nivel_contaminacion": 131.67,
+            "riesgo": "CRÍTICO",
+            "historial": [
+                {
+                    "fecha": "2026-07-06T22:28:00",
+                    "id_sensor": "A001",
+                    "nombre_sensor": "Sensor de Aire Urbano",
+                    "tipo_sensor": "SensorAire",
+                    "ubicacion": "Zona urbana central",
+                    "valor_medido": 131.67,
+                    "unidad_medida": "ICA Aire",
+                    "nivel_contaminacion": 131.67,
+                    "riesgo": "CRÍTICO",
+                    "detalle": {
+                        "co2_ppm": 1300.0,
+                        "pm25": 95.0,
+                        "pm10": 160.0
+                    }
+                }
+            ]
+        },
+        {
+            "id_sensor": "W001",
+            "nombre_sensor": "Sensor de Agua de Río",
+            "tipo": "SensorAgua",
+            "ubicacion": "Ribera principal",
+            "estado": "activo",
+            "unidad_medida": "ICA Agua",
+            "nivel_contaminacion": 165.0,
+            "riesgo": "CRÍTICO",
+            "historial": [
+                {
+                    "fecha": "2026-07-06T22:28:00",
+                    "id_sensor": "W001",
+                    "nombre_sensor": "Sensor de Agua de Río",
+                    "tipo_sensor": "SensorAgua",
+                    "ubicacion": "Ribera principal",
+                    "valor_medido": 165.0,
+                    "unidad_medida": "ICA Agua",
+                    "nivel_contaminacion": 165.0,
+                    "riesgo": "CRÍTICO",
+                    "detalle": {
+                        "ph": 5.8,
+                        "turbidez_NTU": 95.0,
+                        "oxigeno_disuelto_mgL": 3.0,
+                        "conductividad_uScm": 1800.0
+                    }
+                }
+            ]
+        },
+        {
+            "id_sensor": "T001",
+            "nombre_sensor": "Sensor de Temperatura Ambiental",
+            "tipo": "SensorTemperatura",
+            "ubicacion": "Zona forestal",
+            "estado": "activo",
+            "unidad_medida": "°C",
+            "nivel_contaminacion": 32.8,
+            "riesgo": "MODERADO",
+            "historial": [
+                {
+                    "fecha": "2026-07-06T22:28:00",
+                    "id_sensor": "T001",
+                    "nombre_sensor": "Sensor de Temperatura Ambiental",
+                    "tipo_sensor": "SensorTemperatura",
+                    "ubicacion": "Zona forestal",
+                    "valor_medido": 36.0,
+                    "unidad_medida": "°C",
+                    "nivel_contaminacion": 32.8,
+                    "riesgo": "MODERADO",
+                    "detalle": {
+                        "temperatura_c": 36.0,
+                        "humedad_pct": 82.0
+                    }
+                }
+            ]
+        },
+        {
+            "id_sensor": "IA001",
+            "nombre_sensor": "Sensor Inteligente Ambiental",
+            "tipo": "SensorInteligente",
+            "ubicacion": "Estación integral",
+            "estado": "activo",
+            "unidad_medida": "Índice inteligente",
+            "nivel_contaminacion": 109.82,
+            "riesgo": "CRÍTICO",
+            "historial": [
+                {
+                    "fecha": "2026-07-06T22:28:00",
+                    "id_sensor": "IA001",
+                    "nombre_sensor": "Sensor Inteligente Ambiental",
+                    "tipo_sensor": "SensorInteligente",
+                    "ubicacion": "Estación integral",
+                    "valor_medido": 0.0,
+                    "unidad_medida": "Índice inteligente",
+                    "nivel_contaminacion": 0.0,
+                    "riesgo": "BAJO",
+                    "detalle": {
+                        "modo_inteligente": true
+                    }
+                }
+            ]
+        }
+    ],
+    "alertas": [
+        {
+            "fecha": "2026-07-06T22:28:00",
+            "sensor": "Sensor de Aire Urbano",
+            "tipo": "SensorAire",
+            "ubicacion": "Zona urbana central",
+            "nivel_contaminacion": 131.67,
+            "riesgo": "CRÍTICO",
+            "mensaje": "Nivel crítico detectado. Se requiere revisión ambiental.",
+            "recomendacion": "Reducir exposición, revisar fuentes de humo/polvo y notificar a la autoridad ambiental."
+        },
+        {
+            "fecha": "2026-07-06T22:28:00",
+            "sensor": "Sensor de Agua de Río",
+            "tipo": "SensorAgua",
+            "ubicacion": "Ribera principal",
+            "nivel_contaminacion": 165.0,
+            "riesgo": "CRÍTICO",
+            "mensaje": "Nivel crítico detectado. Se requiere revisión ambiental.",
+            "recomendacion": "Tomar muestra de laboratorio, restringir uso y comunicar a gestión ambiental."
+        },
+        {
+            "fecha": "2026-07-06T22:28:00",
+            "sensor": "Sensor Inteligente Ambiental",
+            "tipo": "SensorInteligente",
+            "ubicacion": "Estación integral",
+            "nivel_contaminacion": 109.82,
+            "riesgo": "CRÍTICO",
+            "mensaje": "El SensorInteligente detectó una anomalía ambiental general.",
+            "recomendacion": "Reducir exposición, revisar fuentes de humo/polvo y notificar a la autoridad ambiental."
+        }
+    ]
+}

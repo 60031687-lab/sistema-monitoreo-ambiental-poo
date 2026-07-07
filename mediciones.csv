@@ -1,0 +1,5 @@
+fecha,id_sensor,nombre_sensor,tipo_sensor,ubicacion,valor_medido,unidad_medida,nivel_contaminacion,riesgo,detalle
+2026-07-06T22:28:00,A001,Sensor de Aire Urbano,SensorAire,Zona urbana central,131.67,ICA Aire,131.67,CRÍTICO,"{""co2_ppm"": 1300.0, ""pm25"": 95.0, ""pm10"": 160.0}"
+2026-07-06T22:28:00,W001,Sensor de Agua de Río,SensorAgua,Ribera principal,165.0,ICA Agua,165.0,CRÍTICO,"{""ph"": 5.8, ""turbidez_NTU"": 95.0, ""oxigeno_disuelto_mgL"": 3.0, ""conductividad_uScm"": 1800.0}"
+2026-07-06T22:28:00,T001,Sensor de Temperatura Ambiental,SensorTemperatura,Zona forestal,36.0,°C,32.8,MODERADO,"{""temperatura_c"": 36.0, ""humedad_pct"": 82.0}"
+2026-07-06T22:28:00,IA001,Sensor Inteligente Ambiental,SensorInteligente,Estación integral,0.0,Índice inteligente,0.0,BAJO,"{""modo_inteligente"": true}"
