@@ -293,6 +293,7 @@ Este proyecto demuestra la aplicación de la Programación Orientada a Objetos e
 ## Autor
 
 **Jheison Wesley Ramos Becerra**  
+**Edgar Heiner Jauregui Epiquien**
 Estudiante de Programación Orientada a Objetos
 
 ---
